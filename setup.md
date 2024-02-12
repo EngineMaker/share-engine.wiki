@@ -30,11 +30,11 @@ docker compose -f backend/docker-compose.yml exec db psql -h db -U enginemaker s
 パスワードを聞かれるので「password」
 
 ### データベースGUI
-playgroundフォルダの下に「*.sql」というファイルがいくつかあって、そこからSQLを実行することができます  
+playgroundフォルダの下に「*.sql」というファイルがいくつかあって、そこからSQLを実行することができます(プルリク中…)  
 新しくsqlファイルを作って実行することもできます
 
 ### APIを直接呼んでみたい
-playgroundフォルダの下に「api.rest」というファイルがあって、ここからAPIを呼ぶことができます
+playgroundフォルダの下に「api.rest」というファイルがあって、ここからAPIを呼ぶことができます(プルリク中…)
 
 ## フロントエンド
 
