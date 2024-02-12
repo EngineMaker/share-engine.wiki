@@ -79,7 +79,6 @@ sdk use java 17.0.10-amzn
 ### 必要なライブラリをインストール
 
 ```
-pnpm i @react-native-community/cli-platform-android @react-native/gradle-plugin -D # PR中
 pnpm i
 bundle
 ```
