@@ -5,7 +5,9 @@ gh repo clone EngineMaker/share-engine
 cd share-engine
 ```
 
-## backend
+## バックエンド
+
+APIとかデータベースがある
 
 - [Docker](https://www.docker.com/)を入れる
 
@@ -34,7 +36,9 @@ playgroundフォルダの下に「*.sql」というファイルがいくつか�
 ### APIを直接呼んでみたい
 playgroundフォルダの下に「api.rest」というファイルがあって、ここからAPIを呼ぶことができます
 
-## frontend
+## フロントエンド
+
+スマホのUIがある
 
 - [Xcode](https://apps.apple.com/jp/app/xcode/id497799835)を入れる
 - [Android studio](https://developer.android.com/studio)を入れる
