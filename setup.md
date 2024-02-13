@@ -120,3 +120,8 @@ _iPhoneの外枠が表示された後にすごい待たされる_
 
 `a` を押すとAndroidのシミュレータが起動するらしい  
 _私の環境では起動せず、Android Studio上でシミュレータを起動してから `a` ボタンを押したらアプリがインストールされて立ち上がりました。_  
+
+
+iOS | Android
+-- | --
+![image](https://github.com/EngineMaker/share-engine/assets/19232182/0488ebdc-cff8-461e-8fbd-7b41f9cacd3c) | ![image](https://github.com/EngineMaker/share-engine/assets/19232182/2ab32506-ecea-4ade-8b24-0093e34ab983)
