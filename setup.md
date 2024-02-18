@@ -7,6 +7,19 @@ cd share-engine
 
 ## バックエンド
 
+#### =====以下関根追記=====
+```
+cd backend
+docker-compose up
+```
+にて起動後、
+```
+http://localhost:8000/docs
+```
+でAPIのローカルお試し実行ができます
+
+#### =====以上関根追記=====
+
 APIとかデータベースがある
 
 - [Docker](https://www.docker.com/)を入れる
